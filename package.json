@@ -54,7 +54,7 @@
 		"@types/node": "^26.6.12",
 		"lefthook": "^2.3.3",
 		"tsdown": "^0.23.10",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	},
 	"publishConfig": {
 		"@charliewilco:registry": "https://npm.pkg.github.com/"
