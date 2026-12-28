@@ -50,7 +50,7 @@
 		"format": "biome format --write ./src ./tsdown.config.ts *.json"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@types/node": "^26.6.12",
 		"lefthook": "^2.3.3",
 		"tsdown": "^0.23.12",
